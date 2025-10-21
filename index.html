@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>bookmark form</title>
+</head>
+
+<body>
+    <header>
+        <h1>Bookmarker</h1>
+        <p class="subtitle">احفظ مواقعك المفضلة بسهولة</p>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <form id="bookmark-form" autocomplete="off">
+                <div class="form-control">
+                    <label for="site-name">Website Name</label>
+                    <input type="text" id="site-name" placeholder="مثال: MDN Web Docs" required />
+                </div>
+
+                <div class="form-control">
+                    <label for="site-url">Website URL</label>
+                    <input type="url" id="site-url" placeholder="https://example.com" required />
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn primary">Add Bookmark</button>
+                    <button type="button" id="clear-btn" class="btn danger">Clear All</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="bookmarks-section">
+            <h2>Your Bookmarks</h2>
+            <div id="bookmarks-list" class="bookmarks-list">
+            </div>
+            <p id="empty-msg" class="empty-msg">مافيش بوكماركس حتى دلوقتي — ضيف واحد :)</p>
+        </section>
+    </main>
+
+    <footer>
+        <small>Made with ♥️ — Menna Alaa</small>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
